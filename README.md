@@ -117,3 +117,18 @@ For maintainers — steps to cut a new release.
 - [ ] Changelog tweet/LinkedIn
 - [ ] Update roadmap backlog
 - [ ] Celebrate 🎉
+
+
+## Acknowledgements
+
+This project would not exist without the help of many people:
+
+- All contributors who submitted PRs and issues ❤️
+- [Spring Boot](https://spring.io/projects/spring-boot) — for the framework
+- [Flyway](https://flywaydb.org/) — for database migrations
+- The open source community — for inspiration
+
+### Top Contributors
+[![Contributors](https://img.shields.io/badge/contributors-42-blue.svg)](https://github.com/Selahvoss/pi-textbook/graphs/contributors)
+
+Thanks also to our [sponsors and backers](#sponsors)! 💜
