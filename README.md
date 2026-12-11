@@ -132,3 +132,11 @@ This project would not exist without the help of many people:
 [![Contributors](https://img.shields.io/badge/contributors-42-blue.svg)](https://github.com/Selahvoss/pi-textbook/graphs/contributors)
 
 Thanks also to our [sponsors and backers](#sponsors)! 💜
+
+
+## Data Safety Warning
+Always back up your data before upgrading.
+Custom low-level operations carry corruption risk.
+Test all migrations in staging first.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
